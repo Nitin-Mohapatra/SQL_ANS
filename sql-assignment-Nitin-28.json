@@ -1,0 +1,90 @@
+{
+  "student": {
+    "name": "Nitin",
+    "rollNo": "28",
+    "class": "BCA",
+    "email": "nitinmohapatra26@gmail.com"
+  },
+  "answers": [
+    {
+      "question": "1",
+      "sql": "select * from books where published_year < 1950"
+    },
+    {
+      "question": "2",
+      "sql": "select * from members where join_date = 2023"
+    },
+    {
+      "question": "3",
+      "sql": "select * from Books where genere = 'Fantasy' ORDER by title;"
+    },
+    {
+      "question": "4",
+      "sql": "update members \nset email = 'carol.p@email.com' \nwhere name = \"Carol Patel\""
+    },
+    {
+      "question": "5",
+      "sql": "DELETE FROM TABLE members\nWHERE name = 'Darve Singh'"
+    },
+    {
+      "question": "6",
+      "sql": "SELECT * FROM books\nWHERE return_date IS NULL"
+    },
+    {
+      "question": "7",
+      "sql": "SELECT MEMBER_ID FROM\nMEMBERS WHERE NAME = \"Alice Chen\"\n\nSELECT b.title, b.author\nFROM books AS b\nJOIN loans AS l\n    ON b.book_id = l.book_id\nWHERE l.member_id = 3;"
+    },
+    {
+      "question": "8",
+      "sql": "INSET INTO BOOKS VALUES\n('Pride and Prejudice','Jane Austen','Classic',1813)"
+    },
+    {
+      "question": "9",
+      "sql": "SELECT * FROM MEMBERS \nWHERE EMAIL LIKE ''@email.com';"
+    },
+    {
+      "question": "10",
+      "sql": "SELECT m.name, COUNT(l.book_id) AS books_borrowed\nFROM members AS m\nJOIN loans AS l\n    ON m.member_id = l.member_id\nGROUP BY m.name;\n"
+    },
+    {
+      "question": "11",
+      "sql": "SELECT * FROM BOOKS \nWHERE TITLE LIKE '%THE5';"
+    },
+    {
+      "question": "12",
+      "sql": "SELECT * FROM LOANS WHERE\nRETURN_DATE IS NULL\nAND CURDATE() > loan_date + INTERVAL 14;"
+    },
+    {
+      "question": "13",
+      "sql": "UPDATE BOOKS \nSET GENRE = 'Adventure Fantasy'\nWHERE GENRE = 'Fantasy'"
+    },
+    {
+      "question": "14",
+      "sql": "SELECT m.name, l.member_id\nFROM members AS m\nLEFT JOIN loans AS l\n    ON m.member_id = l.member_id\nWHERE l.member_id IS NULL;\n"
+    },
+    {
+      "question": "15",
+      "sql": ""
+    },
+    {
+      "question": "16",
+      "sql": "DELETE FROM LOANS \nWHERE RETURN_DATE < '2023-05-20';"
+    },
+    {
+      "question": "17",
+      "sql": "SELECT  m.name, l.loan_date, l.return_date\nFROM MEMBERS AS M\nJOIN LOANS AS L\nON M.MEMBER_ID = L.MEMBER_ID;"
+    },
+    {
+      "question": "18",
+      "sql": "DELETE FROM LOANS \nWHERE RETURN_DATE BETWEEN '1900' AND '1900 ';"
+    },
+    {
+      "question": "19",
+      "sql": "INSERT INTO loans (book_id, member_id, loan_date, return_date)\nSELECT book_id, 5, CURDATE(), NULL\nFROM books\nWHERE title = 'The Hobbit';\n"
+    },
+    {
+      "question": "20",
+      "sql": "SELECT MIN(JOIN_DATE) AS earliest FROM MEMBERS ;"
+    }
+  ]
+}
